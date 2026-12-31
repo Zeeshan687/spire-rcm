@@ -45,7 +45,6 @@
           </div>
           <div class="contact-form-card">
             <h2>Send us a message</h2>
-            <p class="contact-privacy-note">Please do not include patient information.</p>
             <form class="contact-form">
               <label class="field"><span>Name</span><input type="text" name="name" autocomplete="name" placeholder="Your name" required></label>
               <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
@@ -53,6 +52,8 @@
               <label class="field"><span>Practice Name</span><input type="text" name="practice" autocomplete="organization" placeholder="Your practice name" required></label>
               <label class="field contact-message-field"><span>Message</span><textarea name="message" rows="5" placeholder="How can we help?" required></textarea></label>
               <button class="button button--primary contact-submit" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+              <p class="contact-privacy-note">Please do not include patient information.</p>
             </form>
           </div>
         </div>

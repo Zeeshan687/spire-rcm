@@ -355,6 +355,8 @@ if (servicePage) {
               <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
               <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" placeholder="Your phone number" required></label>
               <button class="button button--primary form-submit" type="submit">Request a Consultation <span aria-hidden="true">↗</span></button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+              <p class="contact-privacy-note">Please do not include patient information.</p>
             </form>
           </div>
         </div>

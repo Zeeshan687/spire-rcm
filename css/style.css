@@ -2227,6 +2227,7 @@ h1 span {
 }
 
 .contact-privacy-note {
+	grid-column: 1 / -1;
 	margin: 8px 0 22px;
 	color: var(--muted);
 	font-size: 11px;

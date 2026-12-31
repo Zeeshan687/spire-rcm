@@ -59,39 +59,84 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-const contactPageForm = document.querySelector('.contact-form');
+const web3FormsKey = 'c37ad962-8d72-4f8c-b70e-d67a7a15cce1';
 
-if (contactPageForm) {
-  const savedDraft = sessionStorage.getItem('spireContactDraft');
-  if (savedDraft) {
-    const draft = JSON.parse(savedDraft);
-    ['name', 'email', 'phone'].forEach((fieldName) => {
-      const field = contactPageForm.elements.namedItem(fieldName);
-      if (field && draft[fieldName]) {
-        field.value = draft[fieldName];
-      }
-    });
-    sessionStorage.removeItem('spireContactDraft');
+function pageNameForSubject() {
+  const pathname = window.location.pathname;
+  if (pathname.includes('/services/')) {
+    return `${document.title.replace(/^Spire RCM \| /, '')} Page`;
   }
-
-  contactPageForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-  });
+  if (pathname.endsWith('/contact.html') || pathname.endsWith('contact.html')) {
+    return 'Contact Page';
+  }
+  return 'Home Page';
 }
 
-document.querySelectorAll('.consultation-form, .challenge-form').forEach((form) => {
-  form.addEventListener('submit', (event) => {
+function selectedChallengeText(form) {
+  const selections = Array.from(form.querySelectorAll('input[name="challenges"]:checked')).map((input) => {
+    const label = input.closest('label');
+    return label ? label.textContent.trim() : input.value;
+  });
+  return selections.length ? selections.join(', ') : 'None selected';
+}
+
+document.querySelectorAll('form.consultation-form, form.challenge-form, form.contact-form').forEach((form) => {
+  if (!form.querySelector('input[name="botcheck"]')) {
+    const honeypot = document.createElement('input');
+    honeypot.type = 'checkbox';
+    honeypot.name = 'botcheck';
+    honeypot.className = 'hidden';
+    honeypot.style.display = 'none';
+    form.append(honeypot);
+  }
+
+  let status = form.querySelector('.form-status');
+  if (!status) {
+    status = document.createElement('p');
+    status.className = 'form-status';
+    status.setAttribute('role', 'status');
+    status.setAttribute('aria-live', 'polite');
+    form.append(status);
+  }
+
+  form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    const draft = {};
-    ['name', 'email', 'phone'].forEach((fieldName) => {
-      const field = form.elements.namedItem(fieldName);
-      if (field) {
-        draft[fieldName] = field.value;
+
+    const submitButton = form.querySelector('[type="submit"]');
+    const originalButtonHtml = submitButton ? submitButton.innerHTML : '';
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending...';
+    }
+    status.textContent = 'Sending...';
+
+    const formData = new FormData(form);
+    formData.set('access_key', web3FormsKey);
+    formData.set('subject', `Spire RCM Website Submission - ${pageNameForSubject()} - ${form.classList.contains('challenge-form') ? 'Challenges Form' : form.classList.contains('contact-form') ? 'Contact Form' : 'Consultation Form'}`);
+    if (form.classList.contains('challenge-form')) {
+      formData.set('challenges', selectedChallengeText(form));
+    }
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        status.textContent = 'Thank you. Your message was sent successfully.';
+        form.reset();
+      } else {
+        status.innerHTML = 'Sorry, your message could not be sent. Please email <a href="mailto:info@spirercm.com">info@spirercm.com</a>.';
       }
-    });
-    sessionStorage.setItem('spireContactDraft', JSON.stringify(draft));
-    window.location.href = window.location.pathname.includes('/services/')
-      ? '../contact.html'
-      : 'contact.html';
+    } catch (_error) {
+      status.innerHTML = 'Sorry, your message could not be sent. Please email <a href="mailto:info@spirercm.com">info@spirercm.com</a>.';
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.innerHTML = originalButtonHtml;
+      }
+    }
   });
 });
