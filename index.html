@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0d0d0d">
+    <meta name="description" content="Medical billing support for US healthcare providers from Spire RCM.">
+    <title>Spire RCM | Medical Billing Support</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/specialties.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <a class="phone-placeholder" href="contact.html" aria-label="Phone: contact details coming soon">
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5.2 2.8h2.5l1.2 3.1-1.6 1.5a12 12 0 0 0 5.3 5.3l1.5-1.6 3.1 1.2v2.5a1.8 1.8 0 0 1-1.9 1.8A13.8 13.8 0 0 1 3.4 4.7a1.8 1.8 0 0 1 1.8-1.9Z"/></svg>
+          <span>Phone: <strong>Coming soon</strong></span>
+        </a>
+        <a class="topbar-contact" href="contact.html">Contact Us <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Spire RCM home">
+          <img src="images/logo-compact.png" alt="Spire RCM">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a class="nav-link is-current" href="#home" aria-current="page">Home</a>
+          <div class="services-item">
+            <button class="services-toggle nav-link" type="button" aria-expanded="false" aria-controls="services-menu">
+              Services <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="services-menu" id="services-menu">
+              <a class="all-services-link" href="services.html">All Services <span aria-hidden="true">↗</span></a>
+              <a href="services/medical-billing.html">Medical Billing</a>
+              <a href="services/medical-coding.html">Medical Coding</a>
+              <a href="services/billing-audit.html">Medical Billing Audit</a>
+              <a href="services/revenue-cycle-management.html">RCM</a>
+              <a href="services/credentialing.html">Credentialing</a>
+              <a href="services/clearinghouse.html">Clearinghouse</a>
+              <a href="services/healthcare-seo.html">Healthcare SEO</a>
+              <a href="services/denial-management.html">Denial Management</a>
+              <a href="services/physician-billing.html">Physician Billing</a>
+              <a href="services/hospital-billing.html">Hospital Billing</a>
+            </div>
+          </div>
+          <a class="nav-link" href="specialties.html">Specialties</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="button button--primary header-cta" href="contact.html">Talk To An Expert <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero-section" id="home" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Medical Billing Services</p>
+            <h1 id="hero-title"><span>Medical Billing Support</span> for US Healthcare Providers</h1>
+            <p class="hero-description">Spire RCM handles coding, claims and follow-up so your team can focus on patients.</p>
+
+            <form class="consultation-form" id="consultation-form">
+              <label class="field">
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" placeholder="Your name" required>
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+              </label>
+              <label class="field">
+                <span>Phone</span>
+                <input type="tel" name="phone" autocomplete="tel" placeholder="Your phone number" required>
+              </label>
+              <button class="button button--primary form-submit" type="submit">Book a Free Consultation <span aria-hidden="true">↗</span></button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="hero-visual" aria-label="Medical billing team working with claims and patient accounts" role="img">
+            <img src="images/doctor.png" alt="">
+          </div>
+        </div>
+      </section>
+
+      <section class="values-strip" aria-label="Our values">
+        <div class="container values-grid">
+          <div class="value-item">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M12 17.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm9-2a4 4 0 1 0 0-8m-19 17c0-4.1 4.1-7 10-7s10 2.9 10 7v1H2v-1Zm19-6c4.2.6 7 2.9 7 6v1h-4"/></svg>
+            <span>Collaboration</span>
+          </div>
+          <div class="value-item">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="m16 3 11 4v8c0 7.1-4.6 11.6-11 14-6.4-2.4-11-6.9-11-14V7l11-4Z"/><path d="m11.5 15.5 3 3 6-6"/></svg>
+            <span>Integrity</span>
+          </div>
+          <div class="value-item">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="m16 3.5 3.8 7.7 8.5 1.2-6.1 6 1.5 8.5-7.7-4-7.7 4 1.5-8.5-6.1-6 8.5-1.2L16 3.5Z"/><path d="m13 15.5 2 2 4-4"/></svg>
+            <span>Excellence</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-overview" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <header class="services-heading">
+            <p class="section-kicker">What we do</p>
+            <h2 id="services-title">Overview of Our <span>Medical Billing Services</span></h2>
+            <p>Spire RCM manages the billing cycle from patient visit to payment. We code, submit and follow up on claims, so your practice can spend more time on patient care.</p>
+          </header>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M8 4h11l6 6v18H8V4Z"/><path d="M19 4v7h6M12 16h9M12 20h9M12 24h5"/></svg></span>
+              <h3>Medical Billing</h3>
+              <p>Charge entry, claim filing and payment posting handled accurately.</p>
+              <a href="services/medical-billing.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="m11 10-6 6 6 6M21 10l6 6-6 6M18 7l-4 18"/></svg></span>
+              <h3>Medical Coding</h3>
+              <p>Services translated into correct ICD-10, CPT and HCPCS codes.</p>
+              <a href="services/medical-coding.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="14" cy="14" r="8"/><path d="m20 20 7 7M10.5 14l2.4 2.4 4.7-5"/></svg></span>
+              <h3>Billing Audit</h3>
+              <p>A review of your claims to find errors and missed revenue.</p>
+              <a href="services/billing-audit.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M8 10a10 10 0 0 1 17-3l2 2M27 5v4h-4M24 22a10 10 0 0 1-17 3l-2-2M5 27v-4h4"/><path d="M11 16h10M18 12l4 4-4 4"/></svg></span>
+              <h3>Revenue Cycle Management</h3>
+              <p>Support for every stage from eligibility check to final payment.</p>
+              <a href="services/revenue-cycle-management.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="10" r="5"/><path d="M6 27c.5-5.3 4-8 10-8s9.5 2.7 10 8H6Z"/><path d="m11 24 3 3 7-8"/></svg></span>
+              <h3>Credentialing</h3>
+              <p>Help with provider enrollment and payer applications.</p>
+              <a href="services/credentialing.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><rect x="4" y="7" width="10" height="8" rx="2"/><rect x="18" y="17" width="10" height="8" rx="2"/><path d="M14 11h5a4 4 0 0 1 4 4v2M18 21h-5a4 4 0 0 1-4-4v-2M11 9l3 2-3 2M21 19l-3 2 3 2"/></svg></span>
+              <h3>Clearinghouse</h3>
+              <p>Electronic claim submission to payers, with errors flagged for correction.</p>
+              <a href="services/clearinghouse.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="13" cy="13" r="8"/><path d="m19 19 7 7M9 15l3-3 2 2 4-5"/><path d="M9 17h8"/></svg></span>
+              <h3>Healthcare SEO</h3>
+              <p>Helping patients find your practice online.</p>
+              <a href="services/healthcare-seo.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7-4.6 11.6-11 14C9.6 26.6 5 22 5 15V7l11-4Z"/><path d="M16 10v7M16 22h.01"/></svg></span>
+              <h3>Denial Management</h3>
+              <p>Finding why claims were denied, correcting them and appealing.</p>
+              <a href="services/denial-management.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 27h22M8 27V12l8-6 8 6v15M12 16h2M18 16h2M12 20h2M18 20h2M14 27v-4h4v4"/></svg></span>
+              <h3>Physician Billing</h3>
+              <p>Billing for professional services of individual and group practices.</p>
+              <a href="services/physician-billing.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="service-card">
+              <span class="service-icon"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 27h22M7 27V9h18v18M12 9V5h8v4M12 14h2M18 14h2M12 19h2M18 19h2M14 27v-5h4v5"/><path d="M16 11v4M14 13h4"/></svg></span>
+              <h3>Hospital Billing</h3>
+              <p>Facility claim support for hospitals.</p>
+              <a href="services/hospital-billing.html">Explore More <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="claims-support" aria-labelledby="claims-title">
+        <div class="container">
+          <header class="claims-heading">
+            <h2 id="claims-title">Medical Claims Billing Support</h2>
+            <p>Careful claims work, from submission to payment.</p>
+          </header>
+          <div class="claims-layout">
+            <div class="claims-visual">
+              <img src="images/claims.png" alt="A claims form reviewed and prepared for electronic submission">
+            </div>
+            <div class="claims-content">
+              <div class="claims-points">
+                <article class="claims-point">
+                  <h3>Careful Data Handling</h3>
+                  <p>Patient information is treated with care at every step.</p>
+                </article>
+                <article class="claims-point">
+                  <h3>Accurate Claims</h3>
+                  <p>Claims are checked for errors before they are sent.</p>
+                </article>
+                <article class="claims-point">
+                  <h3>Electronic Submission</h3>
+                  <p>Claims go to payers electronically.</p>
+                </article>
+                <article class="claims-point">
+                  <h3>Follow-up and Appeals</h3>
+                  <p>We track unpaid and denied claims and act on them.</p>
+                </article>
+              </div>
+              <a class="button button--primary claims-cta" href="contact.html">Book Free Consultation <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="why-spire" aria-labelledby="why-title">
+        <div class="container">
+          <header class="section-heading">
+            <p class="section-kicker">A partner in your corner</p>
+            <h2 id="why-title">Why Choose <span>Spire RCM</span></h2>
+          </header>
+          <div class="why-grid">
+            <p class="why-intro">We work as an extension of your team, with clear communication and regular reporting.</p>
+            <ul class="why-list">
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Patient Verification</span></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Claim Scrubbing</span></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Claim Submission</span></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Revenue Cycle Management</span></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>A/R Follow-up</span></li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Clear Reporting</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="our-process" aria-labelledby="process-title">
+        <div class="container">
+          <header class="section-heading process-heading">
+            <p class="section-kicker">From first check to final report</p>
+            <h2 id="process-title">Our <span>Process</span></h2>
+          </header>
+          <ol class="process-list">
+            <li class="process-step"><span class="step-number">01</span><h3>Verify Eligibility</h3></li>
+            <li class="process-step"><span class="step-number">02</span><h3>Code Services</h3></li>
+            <li class="process-step"><span class="step-number">03</span><h3>Submit Claims</h3></li>
+            <li class="process-step"><span class="step-number">04</span><h3>Follow Up</h3></li>
+            <li class="process-step"><span class="step-number">05</span><h3>Post Payments and Report</h3></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="challenge-section" id="contact" aria-labelledby="challenge-title">
+        <div class="container">
+          <div class="challenge-card">
+            <header class="challenge-heading">
+              <p class="section-kicker">Let’s find a better way forward</p>
+              <h2 id="challenge-title">Which of these challenges are you facing as a provider?</h2>
+            </header>
+            <form class="challenge-form" id="challenge-form">
+              <fieldset class="challenge-options">
+                <legend>Select any that apply</legend>
+                <label><input type="checkbox" name="challenges" value="slow-follow-up"><span>Slow follow-up on claims and payments</span></label>
+                <label><input type="checkbox" name="challenges" value="ar-over-90"><span>Accounts receivable over 90 days</span></label>
+                <label><input type="checkbox" name="challenges" value="patient-balances"><span>Rising patient balances</span></label>
+                <label><input type="checkbox" name="challenges" value="unclear-reporting"><span>Unclear reporting</span></label>
+                <label><input type="checkbox" name="challenges" value="falling-collections"><span>Falling collections</span></label>
+              </fieldset>
+              <div class="challenge-fields">
+                <label class="challenge-field" for="challenge-name">Name
+                  <input id="challenge-name" type="text" name="name" autocomplete="name" placeholder="Your name" required>
+                </label>
+                <label class="challenge-field" for="challenge-email">Email
+                  <input id="challenge-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+                </label>
+                <label class="challenge-field" for="challenge-phone">Phone
+                  <input id="challenge-phone" type="tel" name="phone" autocomplete="tel" placeholder="Your phone number" required>
+                </label>
+              </div>
+              <button class="button challenge-submit" type="submit">FREE CONSULTATION <span aria-hidden="true">↗</span></button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" hidden aria-hidden="true" aria-labelledby="testimonials-title">
+        <div class="container">
+          <h2 id="testimonials-title">What our partners say</h2>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">Testimonial placeholder</article>
+            <article class="testimonial-card">Testimonial placeholder</article>
+            <article class="testimonial-card">Testimonial placeholder</article>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-specialties" id="home-specialties" aria-labelledby="home-specialties-title">
+        <div class="container">
+          <header class="section-heading specialties-home-heading">
+            <p class="section-kicker">Care across specialties</p>
+            <h2 id="home-specialties-title">Specialties We <span>Serve</span></h2>
+          </header>
+          <div class="specialty-grid" data-specialty-list data-specialty-limit="6"></div>
+          <div class="specialties-view-all">
+            <a class="button button--primary" href="specialties.html">View All Specialties <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section" aria-labelledby="faq-title">
+        <div class="container faq-container">
+          <header class="section-heading">
+            <p class="section-kicker">Helpful answers</p>
+            <h2 id="faq-title">Frequently Asked <span>Questions</span></h2>
+          </header>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>What is medical billing?</summary>
+              <p>Preparing, submitting and following up on claims so providers get paid.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Which services do you offer?</summary>
+              <p>Billing, coding, credentialing, denial management and full revenue cycle support.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What happens if a claim is denied?</summary>
+              <p>We find the reason, correct the claim and resubmit or appeal it.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How do I get started?</summary>
+              <p>Fill in the form and we will contact you to discuss your practice.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer-contact">
+      <div class="container footer-grid">
+        <div class="footer-brand-column">
+          <a class="footer-brand" href="#home" aria-label="Spire RCM home">
+            <img src="images/logo-compact-white.png" alt="Spire RCM">
+          </a>
+          <p>Together, we achieve more.</p>
+        </div>
+        <nav class="footer-column" aria-label="Footer pages">
+          <h2>Pages</h2>
+          <a href="#home">Home</a>
+          <a href="services.html">Services</a>
+          <a href="specialties.html">Specialties</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-column" aria-label="Footer services">
+          <h2>Services</h2>
+          <a href="services/medical-billing.html">Medical Billing</a>
+          <a href="services/medical-coding.html">Medical Coding</a>
+          <a href="services/billing-audit.html">Billing Audit</a>
+          <a href="services/revenue-cycle-management.html">Revenue Cycle Management</a>
+          <a href="services/credentialing.html">Credentialing</a>
+          <a href="services/clearinghouse.html">Clearinghouse</a>
+          <a href="services/healthcare-seo.html">Healthcare SEO</a>
+          <a href="services/denial-management.html">Denial Management</a>
+          <a href="services/physician-billing.html">Physician Billing</a>
+          <a href="services/hospital-billing.html">Hospital Billing</a>
+        </nav>
+        <div class="footer-column footer-contact">
+          <h2>Contact</h2>
+          <p>Phone: <a href="contact.html">Coming soon</a></p>
+          <p>Email: <a href="mailto:info@spirercm.com">info@spirercm.com</a></p>
+          <p>Location: <span>Coming soon</span></p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 Spire RCM</span>
+        <span>Collaboration · Integrity · Excellence</span>
+      </div>
+    </footer>
+  </body>
+</html>
